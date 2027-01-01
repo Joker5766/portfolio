@@ -25,10 +25,9 @@ export const allProjects = [
     shortTagline: "Meal Subscription Platform with 500+ Play Store downloads.",
     type: "Mobile Application",
     role: "React Native Developer",
-    status: "Under Development",
+    status: "Live on Play Store",
     featured: true,
-    underDevelopment: true,
-    isUnderDevelopment: true,
+    externalUrl: "https://play.google.com/store/apps/details?id=com.kushd.dabbame",
     year: "2026",
     icon: "🍱",
 
@@ -73,7 +72,7 @@ export const allProjects = [
       {
         label: "View on Play Store",
         type: "primary",
-        url: "https://play.google.com/store/apps/details?id=com.dabbame.app",
+        url: "https://play.google.com/store/apps/details?id=com.kushd.dabbame",
       },
     ],
 

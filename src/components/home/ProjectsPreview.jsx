@@ -86,6 +86,10 @@ const ProjectsPreview = () => {
                 <div
                   onClick={(e) => {
                     if (isDev) return;
+                    if (project.externalUrl) {
+                      window.open(project.externalUrl, "_blank", "noopener,noreferrer");
+                      return;
+                    }
                     const rect = e.currentTarget.getBoundingClientRect();
                     navigate(`/projects/${project.id}`, {
                       state: {
@@ -320,8 +324,8 @@ const ProjectsPreview = () => {
                         </div>
                       ) : (
                         <div className="inline-flex items-center gap-2 text-xs font-semibold text-emerald-400 transition-transform group-hover:translate-x-1.5">
-                          <span>Explore Case Study</span>
-                          <span>→</span>
+                          <span>{project.externalUrl ? "View on Play Store" : "Explore Case Study"}</span>
+                          <span>{project.externalUrl ? "↗" : "→"}</span>
                         </div>
                       )}
                     </div>

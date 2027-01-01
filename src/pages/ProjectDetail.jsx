@@ -28,6 +28,10 @@ const ProjectDetail = ({ isModal = false }) => {
   useEffect(() => {
     if (!project || project?.isUnderDevelopment || project?.underDevelopment) {
       navigate("/", { replace: true });
+      return;
+    }
+    if (project?.externalUrl) {
+      window.location.replace(project.externalUrl);
     }
   }, [project, navigate]);
 
